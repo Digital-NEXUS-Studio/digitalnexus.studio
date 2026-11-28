@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Naqsh (نَقْش) Privacy Policy - Digital NEXUS</title>
-  <meta name="description" content="Privacy policy for Naqsh: Arabic Tattoo & Script (com.digitalnexus.naqsh) by Digital NEXUS.">
+  <meta name="description" content="Privacy policy for Naqsh: Calligraphy &amp; 3D Art (com.digitalnexus.naqsh) by Digital NEXUS.">
   <style>
     :root {
       --bg: #0b0c10;
@@ -65,10 +65,10 @@
     </ul>
 
     <h2>3. Optional User-Initiated AI Bespoke Mode</h2>
-    <p>Curated Gallery Masters, the offline calligraphy engine, 2.5D Skin simulation, Vector SVG/PDF export, and 3D CAD mesh generation run 100% locally offline. Only if AI Studio is enabled in your build and you explicitly tap <strong>AI Bespoke</strong>, your device sends an HTTPS request containing solely: the short Arabic text phrase, chosen script and silhouette preset, an optional monochrome stencil contour mask for letter-spelling accuracy, your random install identifier (for quota tracking), and an active Google Play purchase token (if Pro). No photos, contacts, or personal account details are sent. Requests route through Digital NEXUS's Cloudflare Worker &amp; R2 global phrase cache to upstream AI image providers (OpenAI / Google Gemini API) and generated monochrome stencils are cached by text/style key to eliminate redundant calls.</p>
+    <p>Curated Gallery Masters, the offline calligraphy engine, 2.5D Skin simulation, Vector SVG/PDF export, and 3D CAD mesh generation run 100% locally offline. Only if AI Studio is enabled in your build and you explicitly tap <strong>AI Bespoke</strong>, your device sends an HTTPS request containing solely: the short Arabic text phrase, chosen script and silhouette preset, an optional monochrome stencil contour mask for letter-spelling accuracy, your random install identifier (for quota tracking), and an active Google Play purchase token (if Pro). No photos, contacts, or personal account details are sent. Requests route through Digital NEXUS's Cloudflare Worker to upstream AI image providers (Google Gemini API / OpenAI); generated monochrome stencil artwork is cached persistently in Cloudflare R2 under normalized text/style keys without user account identifiers to eliminate redundant calls, and user-submitted AI quality reports (<code>/v1/report</code> containing phrase, preset, and reason without account or device identifiers) expire automatically after 30 days.</p>
 
-    <h2>4. Google Play Billing &amp; Platform Services</h2>
-    <p>Naqsh uses <strong>Google Play Billing</strong> for optional one-time Stencil Packs and Pro Studio subscriptions. Digital NEXUS never sees your credit card or payment credentials. Google Play handles checkout and sends technical billing diagnostics and purchase records (order ID, SKU, timestamp, status) for purchase restoration and subscription entitlement verification under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <h2>4. Google Play Billing, ML Kit &amp; Platform Services</h2>
+    <p>Naqsh uses <strong>Google Play Billing</strong> for optional one-time Stencil/AI Packs and Pro Studio subscriptions. Digital NEXUS never sees your credit card or payment credentials. Google Play handles checkout and sends technical billing diagnostics and purchase records (order ID, SKU, timestamp, status) for purchase restoration and subscription entitlement verification under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Bundled on-device ML Kit selfie segmentation runs offline on your photos and may emit standard Google Play Services diagnostic telemetry inside the ML Kit runtime without uploading your images.</p>
 
     <h2>5. Permissions &amp; Sharing</h2>
     <p>Naqsh declares only Internet and Google Play Billing permissions (<code>INTERNET</code>, <code>com.android.vending.BILLING</code>). Selecting a camera or gallery photo delegates to Android's system Photo Picker / Camera intent without requiring persistent camera recording privileges or background storage access. When you tap Export (PNG, SVG, PDF, 3D STL, or Artist Sheet), Android's share sheet sends the exported file only to the destination app you choose.</p>
