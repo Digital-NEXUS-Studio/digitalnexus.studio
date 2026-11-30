@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Naqsh (نَقْش) Privacy Policy - Digital NEXUS</title>
-  <meta name="description" content="Privacy policy for Naqsh: Calligraphy &amp; 3D Art (com.digitalnexus.naqsh) by Digital NEXUS.">
+  <meta name="description" content="Privacy policy for Naqsh: Calligraphy &amp; 3D Art (com.naqsh.nexus) by Digital NEXUS.">
   <style>
     :root {
       --bg: #0b0c10;
@@ -50,9 +50,9 @@
 <body>
   <div class="container">
     <h1>Naqsh (نَقْش): Privacy Policy</h1>
-    <p><strong>Effective date:</strong> November 28, 2026<br>
+    <p><strong>Effective date:</strong> November 30, 2026<br>
     <strong>Developer:</strong> Digital NEXUS (<a href="https://digitalnexus.studio">digitalnexus.studio</a>)<br>
-    <strong>Package:</strong> <code>com.digitalnexus.naqsh</code></p>
+    <strong>Package:</strong> <code>com.naqsh.nexus</code></p>
 
     <h2>1. Overview</h2>
     <p>Naqsh is an Arabic calligram design, on-device skin preview, thermal stencil export, and 3D CAD studio. Digital NEXUS does not require user accounts, does not serve advertising, and never uploads your camera/gallery limb photos or Vault library.</p>
@@ -65,7 +65,8 @@
     </ul>
 
     <h2>3. Optional User-Initiated AI Bespoke Mode</h2>
-    <p>Curated Gallery Masters, the offline calligraphy engine, 2.5D Skin simulation, Vector SVG/PDF export, and 3D CAD mesh generation run 100% locally offline. Only if AI Studio is enabled in your build and you explicitly tap <strong>AI Bespoke</strong>, your device sends an HTTPS request containing solely: the short Arabic text phrase, chosen script and silhouette preset, an optional monochrome stencil contour mask for letter-spelling accuracy, your random install identifier (for quota tracking), and an active Google Play purchase token (if Pro). No photos, contacts, or personal account details are sent. Requests route through Digital NEXUS's Cloudflare Worker to upstream AI image providers (Google Gemini API / OpenAI); generated monochrome stencil artwork is cached persistently in Cloudflare R2 under normalized text/style keys without user account identifiers to eliminate redundant calls, and user-submitted AI quality reports (<code>/v1/report</code> containing phrase, preset, and reason without account or device identifiers) expire automatically after 30 days.</p>
+    <p>Curated Gallery Masters, the offline calligraphy engine, 2.5D Skin simulation, Vector SVG/PDF export, and 3D CAD mesh generation run locally on your device. Only when you explicitly tap <strong>AI</strong> to create a design does your device send an HTTPS request containing: the text you typed, the chosen script, shape, frame and quality options, an optional monochrome letter mask for spelling accuracy, your random install identifier (for free-credit tracking), and a Google Play purchase token if you bought credits or Pro. No photos, contacts, or account details are sent.</p>
+    <p>The request goes to Digital NEXUS's Cloudflare Worker, which uses Google's Gemini API to plan the design, draw it, and proofread its spelling before it is shown (OpenAI may be used as a fallback image provider). Finished designs are cached in Cloudflare R2 under a hash of the text and style, without any account or device identifier, so the same request is not paid for twice. To improve future designs, the AI artist keeps short anonymous design notes per shape (for example which strokes formed a teardrop well); your text is removed from these notes before they are saved. To prevent abuse, your IP address is used in hashed form for a daily free-use limit and is not stored in readable form. If you report an AI design, the report request includes your install identifier for rate-limiting, but the stored report contains only the phrase, the style and your reason, and it is deleted automatically after 30 days.</p>
 
     <h2>4. Google Play Billing, ML Kit &amp; Platform Services</h2>
     <p>Naqsh uses <strong>Google Play Billing</strong> for optional one-time Stencil/AI Packs and Pro Studio subscriptions. Digital NEXUS never sees your credit card or payment credentials. Google Play handles checkout and sends technical billing diagnostics and purchase records (order ID, SKU, timestamp, status) for purchase restoration and subscription entitlement verification under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Bundled on-device ML Kit selfie segmentation runs offline on your photos and may emit standard Google Play Services diagnostic telemetry inside the ML Kit runtime without uploading your images.</p>
@@ -77,7 +78,7 @@
     <p>You can delete individual saved calligrams anytime inside the <strong>Vault</strong> tab, or remove all local app data and your anonymous device identifier via Android Settings &rarr; Apps &rarr; Naqsh &rarr; Clear Storage or by uninstalling the app.</p>
 
     <h2>7. Disclaimer</h2>
-    <p>2.5D skin previews and dermal ink-spread aging estimates are artistic simulations only and do not predict medical or biological skin healing. Always verify Arabic spelling, diacritics, and final stencil scale with a licensed tattoo artist prior to tattooing.</p>
+    <p>2.5D skin previews and the softening look preview are artistic illustrations only and do not predict how a tattoo, henna or skin will look over time. Always verify Arabic spelling, diacritics, and final stencil scale with a licensed tattoo artist prior to tattooing.</p>
 
     <h2>8. Contact</h2>
     <p>Digital NEXUS &bull; <a href="mailto:digital.nexus.studios2@gmail.com">digital.nexus.studios2@gmail.com</a> &bull; <a href="https://digitalnexus.studio">digitalnexus.studio</a></p>
