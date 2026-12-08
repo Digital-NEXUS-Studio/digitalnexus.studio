@@ -1,0 +1,5 @@
+# Everything committed here is published on digitalnexus.studio: each deploy exports the whole repo.
+# macOS Finder files (folder view settings), never part of the site.
+.DS_Store
+# Notes and documents kept in this folder on the Mac stay private.
+/*.md
